@@ -1,0 +1,27 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: 100%;
+}
+header {
+    background-color: rgb(50, 167, 145);;
+    display: flex;
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    padding: 15px 20px;
+    justify-content: space-between;
+    align-items: center;
+}
+.trybewarts-login {
+    display: flex;
+}
+header img{
+    width: 90px;
+}
+header h1{
+    font-size: 50px;
+    color: white;
+}
