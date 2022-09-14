@@ -17,6 +17,11 @@ header {
   justify-content: space-between;
   align-items: center;
 }
+header input{
+    border-radius: 5px;
+    padding: 5px;
+    margin: 3px;
+}
 
 .trybewarts-login {
   display: flex;
