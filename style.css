@@ -4,6 +4,9 @@
   box-sizing: border-box;
   font-size: 100%;
 }
+body {
+    background-color:rgb(218, 214, 214);
+}
 
 header {
   background-color: rgb(50, 167, 145);
@@ -20,7 +23,7 @@ header {
 header input{
     border-radius: 5px;
     padding: 5px;
-    margin: 3px;
+    margin:  0 3px;
 }
 
 .trybewarts-login {
@@ -44,6 +47,7 @@ main form {
 #main-container {
   display: flex;
   justify-content: center;
+  
 }
 
 #evaluation-form {
@@ -58,5 +62,35 @@ main form {
 
 .container {
   display: flex;
+}
+#box2 {
+    display: flex;
+    margin-top: 15px;
+}
+#sua-familia {
+    margin: 4px;
+    width: 200px;
+    
+}
+#sua-familia input{
+    margin: 8px;
+    
+}
+#vontade-aprende {
+    margin: 5px;
+    display: flexbox;
+}
+#vontade-aprende input{
+    margin: 8px;
+    
+}
+#campo-avaliacao {
+    margin-bottom: 20px;
+}
+textarea {
+    width: 100%;
+    margin-top: 10px;
+    resize: none;
+    margin-bottom: 10px;
 }
 
