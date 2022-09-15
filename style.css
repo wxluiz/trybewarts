@@ -86,7 +86,7 @@ main form {
   flex-direction: column;
 }
 
-#vontade-aprende input{
+#vontade-aprende input {
   margin: 8px;
 }
 
@@ -103,7 +103,10 @@ textarea {
 
 #coluna {
   display: flex;
-  flex-direction: column;
-  flex-wrap: wrap;
+  flex-flow: column wrap;
   height: 110px;
+}
+
+footer {
+  text-align: center;
 }
