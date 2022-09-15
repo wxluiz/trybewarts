@@ -9,3 +9,12 @@ botao.addEventListener('click', () => {
     alert('Olá, Tryber!');
   }
 });
+
+function habilitarBotao() {
+  const submitBtn = document.querySelector('#submit-btn');
+  const agreement = document.querySelector('#agreement');
+  submitBtn.disabled = !agreement.checked;
+}
+
+const agreement = document.querySelector('#agreement');
+agreement.addEventListener('change', habilitarBotao);
